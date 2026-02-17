@@ -208,3 +208,7 @@
 	path = 6-cybulskii-vladimir
 	url = git@github.com:spbu-coding-2025/6-cybulskii-vladimir.git
 	branch = main
+[submodule "6-Ramenart"]
+	path = 6-Ramenart
+	url = https://github.com/spbu-coding-2025/6-Ramenart.git
+	branch = main
